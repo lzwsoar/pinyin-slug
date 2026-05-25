@@ -13,7 +13,8 @@
     "test": "vitest run",
     "dev": "vitest",
     "lint": "eslint src --ext .ts",
-    "release": "release-it"
+    "release": "release-it",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "pinyin",
@@ -28,10 +29,10 @@
     "pinyin-pro": "^3.28.1"
   },
   "devDependencies": {
-    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "release-it": "^20.0.1",
     "tsup": "^8.0.0",
-    "vitest": "^1.0.0",
-    "release-it": "^17.0.0",
-    "@types/node": "^20.0.0"
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
   }
 }
